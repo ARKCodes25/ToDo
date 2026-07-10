@@ -1,16 +1,130 @@
-# React + Vite
+# 📝 To-Do List
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and modern **To-Do List** application built using **React** and **Tailwind CSS**. It enables users to create, edit, complete, and delete tasks while automatically saving them in the browser using **Local Storage**, ensuring tasks persist even after the page is refreshed.
 
-Currently, two official plugins are available:
+> **Note:** This project is optimized for desktop screens and is **not responsive**.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- ➕ Add new tasks
+- ✏️ Edit existing tasks
+- ✅ Mark tasks as completed
+- 🗑️ Delete tasks
+- 💾 Automatically saves tasks using Local Storage
+- 🔄 Tasks persist even after refreshing the page
+- 📋 Clean and intuitive user interface
+- ⚛️ Built with reusable React components
+- 🎨 Modern styling with Tailwind CSS
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tech Stack
+
+- React
+- Tailwind CSS
+- JavaScript (ES6+)
+- HTML5
+- CSS3
+- Vite
+
+---
+
+## 📂 Project Structure
+
+```text
+todo-list/
+├── public/
+│   ├── favicon.svg
+│   └── icons.svg
+│
+├── src/
+│   ├── assets/
+│   ├── components/
+│   ├── App.css
+│   ├── App.jsx
+│   ├── index.css
+│   └── main.jsx
+│
+├── .gitignore
+├── README.md
+├── eslint.config.js
+├── index.html
+├── package-lock.json
+├── package.json
+├── planner.png
+├── postcss.config.mjs
+└── vite.config.js
+```
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Node.js
+- npm
+
+### Installation
+
+1. Clone the repository.
+
+```bash
+git clone https://github.com/your-username/todo-list.git
+```
+
+2. Navigate to the project directory.
+
+```bash
+cd todo-list
+```
+
+3. Install the dependencies.
+
+```bash
+npm install
+```
+
+4. Start the development server.
+
+```bash
+npm run dev
+```
+
+5. Open the local development URL displayed in your terminal.
+
+---
+
+## 🎯 Learning Outcomes
+
+This project helped me strengthen my understanding of:
+
+- React components
+- React Hooks and state management
+- Event handling
+- Conditional rendering
+- Local Storage integration
+- Tailwind CSS styling
+- Project organization with Vite
+
+---
+
+## 📌 Limitations
+
+- ❌ Not responsive (desktop view only)
+- ❌ No backend or database integration
+- ❌ Data is stored locally in the browser and is not synchronized across devices
+
+---
+
+## 🤝 Acknowledgements
+
+This project was developed as part of my learning journey. I referred to YouTube tutorials, official documentation, AI-assisted tools, and my own understanding while building the application and exploring React concepts.
+
+---
+
+## 📄 License
+
+This project is intended for educational and learning purposes.
